@@ -1,0 +1,19 @@
+{
+  "name": "learnhttp",
+  "version": "1.0.0",
+  "description": "Project on http requests",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
