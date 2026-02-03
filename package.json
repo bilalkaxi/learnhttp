@@ -11,6 +11,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "jsdom": "^20.0.3",
     "nodemon": "^3.1.11"
   },
   "devDependencies": {
